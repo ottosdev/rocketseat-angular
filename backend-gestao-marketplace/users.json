@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "email": "novo@example.com",
+    "password": "$2b$10$G/AWJa9n6GoXbN2JjU5YpuBZum/GbtWZR0J76mhVHgTlyMzwEFAm."
+  },
+  {
+    "id": 2,
+    "email": "otto@email.com",
+    "password": "$2b$10$zgFr9TuDllX1HIrQphQYo.rjJln1lnOU1lOi8gw1bY5TLy4VtKTZm"
+  }
+]

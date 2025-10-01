@@ -1,0 +1,19 @@
+import type { HttpInterceptorFn } from '@angular/common/http';
+import { inject } from '@angular/core';
+import { UserAuthService } from '../services/user-auth.service';
+
+export const authInterceptor: HttpInterceptorFn = (req, next) => {
+  const _userAuthService = inject(UserAuthService);
+
+  const HAS_TOKEN = _userAuthService.getUserToken();
+
+  if (HAS_TOKEN) {
+    const newReq = req.clone({
+      headers: req.headers.append('Authorization', `Bearer ${HAS_TOKEN}`),
+    });
+
+    return next(newReq);
+  }
+
+  return next(req);
+};
