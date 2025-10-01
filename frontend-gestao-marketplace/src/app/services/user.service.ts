@@ -1,8 +1,8 @@
 import { HttpClient } from '@angular/common/http';
 import { inject, Injectable } from '@angular/core';
-import { environment } from '../enviroment/enviroment.dev';
 import { IAuthSuccessResponse } from '../pages/interfaces/auth-success-response';
 import { ILogin, ILoginResponse } from '../pages/interfaces/login';
+import { environment } from '../../environments/environment.development';
 
 @Injectable({
   providedIn: 'root' // Significa uma unica instancia para toda a aplicacao
